@@ -63,7 +63,7 @@ Ja. AFX Storage Systeme unterstützen FlexCache sowohl zu als auch von einem AFF
 .Wenn ich ein AFF oder FAS -System (auf dem die Unified ONTAP Persönlichkeit ausgeführt wird) mit einem AFX-System für SnapMirror oder FlexCache verwenden möchte, welche ONTAP Version benötige ich?
 Die SnapMirror -Versionsregeln für AFX sind identisch mit Unified ONTAP.  Dies bedeutet, dass das Quellsystem zum Replizieren von Unified ONTAP innerhalb des unterstützten Versionsbereichs liegen muss.  Für die Replikation von AFX muss das Unified ONTAP -System ONTAP 9.16.1 oder höher aufweisen (die früheste Version, die die Funktion „Advanced Capacity Balancing“ unterstützt).  Für FlexCache gelten für Quell- und Zielsysteme die gleichen Regeln wie in https://www.netapp.com/pdf.html?item=/media/7336-tr4743.pdf["TR-4743"^] .
 
-Es gibt einige Unterschiede bei der Unterstützung von FlexGroup -Volumes.  Ein FlexGroup -Volume auf AFX kann kein Ursprungsvolume für ein FlexCache -Volume sein, das den Writeback-Modus verwendet.
+Es gibt einige Unterschiede bei der Unterstützung von FlexGroup Volumes. Ein FlexGroup Volume auf AFX kann kein Ursprungs-Volume für ein FlexCache Volume im Write-Back-Modus sein.
 
 .Kann ich ONTAPI (ZAPI)-API-Aufrufe an einen AFX-Cluster senden?
 Nein. Mit AFX wird nur die ONTAP REST API unterstützt.  Jeder Automatisierungscode, der ZAPI verwendet, muss zur Verwendung mit AFX in die REST-API konvertiert werden.

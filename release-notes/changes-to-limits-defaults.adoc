@@ -29,6 +29,23 @@ TIP: Um die Leistungsfähigkeit Ihres AFX-Clusters zu ermitteln, sollten Sie die
 | Funktion | Limitänderung | In der Version geändert 
 
 
+| SnapMirror Active Sync für NAS  a| 
+SnapMirror active sync für NAS erhöht die Anzahl der unterstützten Volumes auf 600 für AFX Plattformen (4 x 4).
+| ONTAP 9.20.1 
+
+
+| SnapMirror synchron  a| 
+SnapMirror synchron erhöht die Anzahl der unterstützten Volumes für AFX Plattformen von 400 auf 600.
+| ONTAP 9.20.1 
+
+
+| FlexCache Volumes  a| 
+Die Anzahl der unterstützten FlexCache Volumes erhöht sich auf 2500 pro Knoten und 5000 pro HA-Paar, wenn pro Volume ein Bestandteil verwendet wird.
+
+Die Anzahl der FlexCache Volumes, die aus einem Ursprungs-Volume erstellt werden können, erhöht sich auf 200, und die Anzahl der Writeback-Caches pro Ursprungs-Volume erhöht sich auf 50.
+| ONTAP 9.20.1 
+
+
 | Knoten pro Cluster  a| 
 Sie können Ihren AFX Cluster auf maximal 32 Knoten erweitern. Dadurch lässt sich Ihr AFX Speichersystem an die wachsenden Anforderungen Ihrer Workloads und Anwendungen anpassen. Zu beachten ist, dass die Unterstützung für 32 Knoten mit einem eingeschränkten Funktionsumfang verfügbar ist; für Details steht das NetApp Account-Team zur Verfügung.
 | ONTAP 9.19.1 
