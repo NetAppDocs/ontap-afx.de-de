@@ -147,6 +147,11 @@ Ab ONTAP 9.19.1 bietet ONTAP lokale Unterstützung für NFS über TLS mit TLS 1.
 | Aktualisieren | Beschreibung 
 
 
+| AFX Enterprise Support für 32 Knoten  a| 
+ONTAP AFX Cluster können in einer Größenordnung von 32 Knoten mit vollständiger Unterstützung für Enterprise Funktionen eingesetzt werden, entsprechend den Möglichkeiten, die zuvor nur bei kleineren AFX Implementierungen verfügbar waren. Dadurch können Enterprise Kunden, insbesondere solche mit KI/ML Training und Datenpipelines, größere und dichtere Storage Cluster aufbauen, ohne auf Enterprise Datenservices zu verzichten. AFX übernimmt den vollen Umfang der anwendbaren Funktionen von Unified ONTAP, etwa Tiering, Datenschutz, Snapshots und Ausfallsicherheit. Die Unterstützung für NAS und Objektprotokolle, einschließlich NFS, SMB, S3, FlexGroup und FlexCache, wurde in dieser Größenordnung zusammen mit HA und Recovery Workflows validiert, um einen zuverlässigen Betrieb sicherzustellen, wenn Ihre AFX Implementierungen wachsen.
+
+
+
 | link:../administer/monitor-cluster-performance.html["System Manager-Unterstützung für Details zur Speicherverfügbarkeitszonenkapazität."]  a| 
 Im System Manager können Sie die Details zur Speicherverfügbarkeitszone einsehen, einschließlich Speicherplatzschwellenwerten, Speicherplatzverbrauch durch Snapshots und Datenreduzierung. Sie können außerdem Schwellenwerte für die Speicherplatznutzung auf den Prozentsatz festlegen, bei dem ONTAP Warn- und kritische Benachrichtigungen generieren soll.
 
